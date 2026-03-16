@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>g.a workplace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">MyApp</div>
+
+    <input type="checkbox" id="toggle">
+    <label for="toggle" class="hamburger">&#9776;</label>
+
+    <div class="dropdown">
+        <a href="#" data-target="home">Home</a>
+        <a href="#" data-target="about">About</a>
+        <a href="#" data-target="projects">Projects</a>
+        <a href="#" data-target="contact">Contact</a>
+               
+        
+    </div>
+</nav>
+
+<section class="main active">
+    <h1>Welcome to G.A WORKPLACE </h1>
+    <p>Welcome to G.A WORKPLACE, where creativity meets code. Here, I build innovative solutions—from websites and school management systems to bank systems and web applications. You can use the navbar to explore my work and see my projects in action.</p>
+</section>
+
+<div class="content">
+    <section id="home">
+        <h1>Home Page</h1>
+        <p>Hello, and welcome to my digital space. I am a software developer passionate about building creative and efficient solutions. Explore my work and see how ideas transform into reality.</p>
+        <img src="images/home1.jpg">
+        
+        <h1>What I do</h1>
+        <img src="images/home2.jpg">
+    </section>
+
+    <section id="about">
+        <h1>About</h1>
+        <p>I am a software developer dedicated to crafting clean, reliable code. I enjoy turning complex problems into elegant, practical solutions. With a focus on innovation, I continuously learn and push the boundaries of technology.</p>
+        <img src="images/ab1.jpg">
+        <h1>What I do</h1>
+        <img src="images/ab2.jpg">
+    </section>
+
+    <section id="projects">
+        <h1>Projects</h1>
+        <p>Here you can explore the projects I’ve built from scratch. Each project demonstrates my skills in coding, design, and problem-solving. I strive to create tools and applications that are both functional and visually appealing.</p>
+        <img src="images/pro1.jpg">
+        <h1>Projects</h1>
+        <img src="images/pro2.jpg">
+        <h1>Projects</h1>
+        <img src="images/pro3.jpg"
+    </section>
+    
+    <section id="Contact">
+      <h1>Contact</h1>
+       <p style="font-size: 1.5rem; font-weight: bold;">+260776723679</p>
+          <p style="font-size: 1.5rem; font-weight: bold;">+260964337927</p>
+    </section>
+        
+        
+</div>
+
+<!-- Minimal Footer -->
+<footer class="footer">
+  <p>&copy; 2026 G.A WORKPLACE</p>
+  <p>Contact: +260 123 456 789 | Email: example@domain.com</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
